@@ -1,0 +1,1785 @@
+[
+ {
+  "id": "wankhede",
+  "name": "Wankhede Stadium",
+  "gen": "Marine Bowl",
+  "city": "Mumbai",
+  "cap": 33100,
+  "rope": 58,
+  "bnd": "SHORT",
+  "pitch": "BOUNCY",
+  "tod": "DUSK",
+  "wx": "HAZE",
+  "crowd": [
+   "#2f6df0",
+   "#f4f7ff",
+   "#e5586a"
+  ],
+  "grass": [
+   58,
+   152,
+   88
+  ],
+  "stripe": "band",
+  "ipl": "MI",
+  "hs": 1,
+  "sh": {
+   "e": 0.06,
+   "a0": 0
+  },
+  "tiers": [
+   {
+    "r0": 3,
+    "h0": 1.5,
+    "r1": 16,
+    "h1": 8.5,
+    "rows": 8
+   },
+   {
+    "r0": 17,
+    "h0": 10.5,
+    "r1": 30,
+    "h1": 18.5,
+    "rows": 8
+   },
+   {
+    "r0": 31,
+    "h0": 20,
+    "r1": 42,
+    "h1": 27,
+    "rows": 8
+   }
+  ],
+  "seat": [
+   [
+    38,
+    88,
+    210
+   ],
+   [
+    238,
+    242,
+    250
+   ],
+   [
+    204,
+    58,
+    84
+   ]
+  ],
+  "sm": 0.62,
+  "roof": [
+   226,
+   230,
+   238
+  ],
+  "rf": "arc",
+  "ra": [
+   1.5707963267948966,
+   1.15
+  ],
+  "fas": [
+   "#2f6df0",
+   "#f4f7ff"
+  ],
+  "spons": [
+   "#2f6df0",
+   "#f4f7ff",
+   "#e5586a",
+   "#e8c46a"
+  ],
+  "tx": [
+   "APEX",
+   "T20 LIVE",
+   "NOVA",
+   "BAY"
+  ],
+  "tow": {
+   "a": [
+    0.52,
+    1.57,
+    2.62,
+    3.67,
+    4.71,
+    5.76
+   ],
+   "h": 48,
+   "r": 62,
+   "pw": 5,
+   "ph": 5.5
+  },
+  "scr": {
+   "k": "wide",
+   "a": -2.2
+  },
+  "bk": "mumbai",
+  "sig": [
+   "tricolour"
+  ],
+  "fl": 1,
+  "desc": "A compact bowl by the sea. Short boundaries, a hard bouncy deck and a noisy blue-and-white crowd under a hazy dusk sky."
+ },
+ {
+  "id": "eden",
+  "name": "Eden Gardens",
+  "gen": "Garden Colosseum",
+  "city": "Kolkata",
+  "cap": 68000,
+  "rope": 66,
+  "bnd": "MEDIUM",
+  "pitch": "GREEN",
+  "tod": "NIGHT",
+  "wx": "DEW",
+  "crowd": [
+   "#7a3fc9",
+   "#f0c84b",
+   "#f4f7ff"
+  ],
+  "grass": [
+   62,
+   154,
+   76
+  ],
+  "stripe": "check",
+  "ipl": "KKR",
+  "hs": 1.28,
+  "sh": {
+   "e": 0.05,
+   "a0": 0.4
+  },
+  "tiers": [
+   {
+    "r0": 4,
+    "h0": 1.8,
+    "r1": 19,
+    "h1": 11.5,
+    "rows": 9
+   },
+   {
+    "r0": 20.5,
+    "h0": 14,
+    "r1": 33,
+    "h1": 25,
+    "rows": 9
+   },
+   {
+    "r0": 34.5,
+    "h0": 27.5,
+    "r1": 48,
+    "h1": 39,
+    "rows": 9
+   }
+  ],
+  "seat": [
+   [
+    122,
+    84,
+    170
+   ],
+   [
+    190,
+    180,
+    160
+   ],
+   [
+    96,
+    96,
+    110
+   ]
+  ],
+  "sm": 0.5,
+  "roof": [
+   150,
+   150,
+   158
+  ],
+  "rf": "arc",
+  "ra": [
+   3.141592653589793,
+   0.9
+  ],
+  "fas": [
+   "#7a3fc9",
+   "#f0c84b"
+  ],
+  "spons": [
+   "#7a3fc9",
+   "#f0c84b",
+   "#f4f7ff",
+   "#2fb36d"
+  ],
+  "tx": [
+   "ZENITH",
+   "EDEN T20",
+   "VOLT",
+   "ORBIT"
+  ],
+  "tow": {
+   "a": [
+    0.4,
+    1.85,
+    2.9,
+    3.4,
+    4.5,
+    5.9
+   ],
+   "h": 66,
+   "r": 68,
+   "pw": 5.4,
+   "ph": 6
+  },
+  "scr": {
+   "k": "classic",
+   "a": 2.3
+  },
+  "bk": "kolkata",
+  "sig": [
+   "pillars"
+  ],
+  "fl": 1,
+  "desc": "Towering concrete stands, floodlit and loud. A lively green top early on, thick evening dew and a purple-and-gold crowd."
+ },
+ {
+  "id": "chepauk",
+  "name": "M. A. Chidambaram Stadium",
+  "gen": "Palm Coast Park",
+  "city": "Chennai",
+  "cap": 50000,
+  "rope": 63,
+  "bnd": "MEDIUM",
+  "pitch": "DUSTY",
+  "tod": "DAY",
+  "wx": "CLEAR",
+  "crowd": [
+   "#f0c84b",
+   "#f4f7ff",
+   "#1f4fb8"
+  ],
+  "grass": [
+   96,
+   150,
+   58
+  ],
+  "stripe": "diag",
+  "ipl": "CSK",
+  "hs": 0.88,
+  "sh": {
+   "e": 0.03,
+   "a0": 0
+  },
+  "tiers": [
+   {
+    "r0": 4,
+    "h0": 1.7,
+    "r1": 19,
+    "h1": 9,
+    "rows": 8
+   },
+   {
+    "r0": 20.5,
+    "h0": 11,
+    "r1": 34,
+    "h1": 18,
+    "rows": 8
+   },
+   {
+    "r0": 35.5,
+    "h0": 20,
+    "r1": 47,
+    "h1": 25.5,
+    "rows": 8
+   }
+  ],
+  "seat": [
+   [
+    240,
+    200,
+    60
+   ],
+   [
+    246,
+    246,
+    240
+   ],
+   [
+    40,
+    84,
+    176
+   ]
+  ],
+  "sm": 0.66,
+  "roof": [
+   240,
+   204,
+   72
+  ],
+  "rf": "arc",
+  "ra": [
+   1.5707963267948966,
+   1.35
+  ],
+  "fas": [
+   "#f0c84b",
+   "#f4f7ff"
+  ],
+  "spons": [
+   "#f0c84b",
+   "#1f4fb8",
+   "#f4f7ff",
+   "#2fb36d"
+  ],
+  "tx": [
+   "PALM",
+   "SUPER T20",
+   "SURF",
+   "LION"
+  ],
+  "tow": {
+   "a": [
+    0.7,
+    2.4,
+    3.9,
+    5.5
+   ],
+   "h": 44,
+   "r": 60,
+   "pw": 4.6,
+   "ph": 5
+  },
+  "scr": {
+   "k": "tower",
+   "a": -2.3
+  },
+  "bk": "chennai",
+  "sig": [
+   "ribs"
+  ],
+  "fl": 1,
+  "desc": "A sun-baked ground with low yellow stands. The red-brown surface dries and cracks quickly, so spinners rule the afternoon."
+ },
+ {
+  "id": "chinnaswamy",
+  "name": "M. Chinnaswamy Stadium",
+  "gen": "Garden City Dome",
+  "city": "Bengaluru",
+  "cap": 40000,
+  "rope": 58,
+  "bnd": "SHORT",
+  "pitch": "FLAT",
+  "tod": "NIGHT",
+  "wx": "CLOUDY",
+  "crowd": [
+   "#d7283d",
+   "#161a22",
+   "#f4f7ff"
+  ],
+  "grass": [
+   52,
+   148,
+   80
+  ],
+  "stripe": "wide",
+  "ipl": "RCB",
+  "hs": 1.08,
+  "sh": {
+   "e": 0.04,
+   "a0": 1.2
+  },
+  "tiers": [
+   {
+    "r0": 3,
+    "h0": 1.5,
+    "r1": 15,
+    "h1": 9,
+    "rows": 8
+   },
+   {
+    "r0": 16,
+    "h0": 11,
+    "r1": 28,
+    "h1": 19.5,
+    "rows": 8
+   },
+   {
+    "r0": 29,
+    "h0": 21.5,
+    "r1": 40,
+    "h1": 29,
+    "rows": 8
+   }
+  ],
+  "seat": [
+   [
+    196,
+    40,
+    60
+   ],
+   [
+    30,
+    34,
+    44
+   ],
+   [
+    236,
+    236,
+    240
+   ]
+  ],
+  "sm": 0.58,
+  "roof": [
+   64,
+   70,
+   84
+  ],
+  "rf": "full",
+  "fas": [
+   "#d7283d",
+   "#161a22"
+  ],
+  "spons": [
+   "#d7283d",
+   "#161a22",
+   "#f4f7ff",
+   "#e8c46a"
+  ],
+  "tx": [
+   "VOLT",
+   "GARDEN",
+   "T20 LIVE",
+   "NOVA"
+  ],
+  "tow": {
+   "a": [
+    0,
+    0.52,
+    1.05,
+    1.57,
+    2.1,
+    2.62,
+    3.14,
+    3.67,
+    4.19,
+    4.71,
+    5.24,
+    5.76
+   ],
+   "h": 34,
+   "r": 50,
+   "pw": 3.2,
+   "ph": 2.2
+  },
+  "scr": {
+   "k": "wide",
+   "a": 2.25
+  },
+  "bk": "bengaluru",
+  "sig": [
+   "roofLights"
+  ],
+  "fl": 1,
+  "desc": "Small and steep with a ring of floodlit roof. A flat, fast deck and short boundaries make 200 look ordinary."
+ },
+ {
+  "id": "modi",
+  "name": "Narendra Modi Stadium",
+  "gen": "Grand Ring Arena",
+  "city": "Ahmedabad",
+  "cap": 132000,
+  "rope": 70,
+  "bnd": "BIG",
+  "pitch": "SLOW",
+  "tod": "NIGHT",
+  "wx": "CLEAR",
+  "crowd": [
+   "#1f75b8",
+   "#f08a24",
+   "#f4f7ff"
+  ],
+  "grass": [
+   60,
+   150,
+   86
+  ],
+  "stripe": "ring",
+  "ipl": "GT",
+  "hs": 1.1,
+  "sh": {
+   "e": 0.02,
+   "a0": 0
+  },
+  "tiers": [
+   {
+    "r0": 4,
+    "h0": 1.7,
+    "r1": 22,
+    "h1": 10,
+    "rows": 10
+   },
+   {
+    "r0": 23.5,
+    "h0": 12.5,
+    "r1": 42,
+    "h1": 23,
+    "rows": 10
+   },
+   {
+    "r0": 43.5,
+    "h0": 25,
+    "r1": 62,
+    "h1": 36,
+    "rows": 10
+   }
+  ],
+  "seat": [
+   [
+    44,
+    112,
+    184
+   ],
+   [
+    240,
+    138,
+    36
+   ],
+   [
+    236,
+    240,
+    246
+   ]
+  ],
+  "sm": 0.5,
+  "roof": [
+   238,
+   240,
+   244
+  ],
+  "rf": "full",
+  "fas": [
+   "#1f75b8",
+   "#f4f7ff"
+  ],
+  "spons": [
+   "#1f75b8",
+   "#f08a24",
+   "#f4f7ff",
+   "#2fb36d"
+  ],
+  "tx": [
+   "ARENA",
+   "GRAND",
+   "ZENITH",
+   "T20 LIVE"
+  ],
+  "tow": {
+   "a": [
+    0,
+    0.39,
+    0.79,
+    1.18,
+    1.57,
+    1.96,
+    2.36,
+    2.75,
+    3.14,
+    3.53,
+    3.93,
+    4.32,
+    4.71,
+    5.1,
+    5.5,
+    5.89
+   ],
+   "h": 42,
+   "r": 78,
+   "pw": 3,
+   "ph": 1.8
+  },
+  "scr": {
+   "k": "wide",
+   "a": 2.4
+  },
+  "bk": "ahmedabad",
+  "sig": [
+   "haloRing"
+  ],
+  "fl": 1,
+  "desc": "The world's biggest bowl. A huge outfield, a ring of roof lights and a slow, low surface that rewards patience and spin."
+ },
+ {
+  "id": "jaitley",
+  "name": "Arun Jaitley Stadium",
+  "gen": "Old Fort Ground",
+  "city": "Delhi",
+  "cap": 41820,
+  "rope": 61,
+  "bnd": "MEDIUM",
+  "pitch": "SLOW",
+  "tod": "DUSK",
+  "wx": "HAZE",
+  "crowd": [
+   "#3e78d6",
+   "#d7283d",
+   "#f4f7ff"
+  ],
+  "grass": [
+   84,
+   146,
+   66
+  ],
+  "stripe": "band",
+  "ipl": "DC",
+  "hs": 0.96,
+  "sh": {
+   "e": 0.04,
+   "a0": 0.3
+  },
+  "tiers": [
+   {
+    "r0": 4,
+    "h0": 1.7,
+    "r1": 18,
+    "h1": 9.4,
+    "rows": 9
+   },
+   {
+    "r0": 19.5,
+    "h0": 11.5,
+    "r1": 33,
+    "h1": 20,
+    "rows": 9
+   },
+   {
+    "r0": 34.5,
+    "h0": 22.5,
+    "r1": 46,
+    "h1": 29,
+    "rows": 9
+   }
+  ],
+  "seat": [
+   [
+    196,
+    142,
+    98
+   ],
+   [
+    160,
+    102,
+    80
+   ],
+   [
+    120,
+    92,
+    84
+   ]
+  ],
+  "sm": 0.55,
+  "roof": [
+   190,
+   132,
+   98
+  ],
+  "rf": "arc",
+  "ra": [
+   4.71238898038469,
+   1.2
+  ],
+  "fas": [
+   "#3e78d6",
+   "#d7283d"
+  ],
+  "spons": [
+   "#3e78d6",
+   "#d7283d",
+   "#f4f7ff",
+   "#e8c46a"
+  ],
+  "tx": [
+   "FORT",
+   "CAPITAL",
+   "APEX",
+   "NOVA"
+  ],
+  "tow": {
+   "a": [
+    0.8,
+    2.35,
+    3.9,
+    5.5
+   ],
+   "h": 52,
+   "r": 62,
+   "pw": 4.8,
+   "ph": 5.2
+  },
+  "scr": {
+   "k": "tower",
+   "a": -2.25
+  },
+  "bk": "delhi",
+  "sig": [
+   "sandstone"
+  ],
+  "fl": 1,
+  "desc": "Sandstone-coloured stands near an old fort. Winter smog hangs in the air and the dry, slow surface grips for spinners."
+ },
+ {
+  "id": "uppal",
+  "name": "Rajiv Gandhi Intl. Stadium",
+  "gen": "Rock Hill Stadium",
+  "city": "Hyderabad",
+  "cap": 55000,
+  "rope": 64,
+  "bnd": "MEDIUM",
+  "pitch": "DUSTY",
+  "tod": "NIGHT",
+  "wx": "CLEAR",
+  "crowd": [
+   "#f08a24",
+   "#161a22",
+   "#f4f7ff"
+  ],
+  "grass": [
+   72,
+   150,
+   70
+  ],
+  "stripe": "fan",
+  "ipl": "SRH",
+  "hs": 1,
+  "sh": {
+   "e": 0.07,
+   "a0": 1.57
+  },
+  "tiers": [
+   {
+    "r0": 4,
+    "h0": 1.7,
+    "r1": 20,
+    "h1": 9.8,
+    "rows": 9
+   },
+   {
+    "r0": 21.5,
+    "h0": 12.5,
+    "r1": 36,
+    "h1": 21,
+    "rows": 9
+   },
+   {
+    "r0": 37.5,
+    "h0": 24,
+    "r1": 52,
+    "h1": 32.5,
+    "rows": 9
+   }
+  ],
+  "seat": [
+   [
+    240,
+    138,
+    36
+   ],
+   [
+    40,
+    44,
+    52
+   ],
+   [
+    236,
+    236,
+    240
+   ]
+  ],
+  "sm": 0.55,
+  "roof": [
+   236,
+   134,
+   44
+  ],
+  "rf": "arc",
+  "ra": [
+   0,
+   1
+  ],
+  "fas": [
+   "#f08a24",
+   "#161a22"
+  ],
+  "spons": [
+   "#f08a24",
+   "#161a22",
+   "#f4f7ff",
+   "#5bb7ff"
+  ],
+  "tx": [
+   "ROCK",
+   "SUN T20",
+   "ORBIT",
+   "VOLT"
+  ],
+  "tow": {
+   "a": [
+    0.52,
+    1.57,
+    2.62,
+    3.67,
+    4.71,
+    5.76
+   ],
+   "h": 50,
+   "r": 66,
+   "pw": 5.2,
+   "ph": 5.6
+  },
+  "scr": {
+   "k": "wide",
+   "a": -2.3
+  },
+  "bk": "hyderabad",
+  "sig": [
+   "canopy"
+  ],
+  "fl": 1,
+  "desc": "A modern bowl ringed by granite boulders. Two big orange canopies, a night-time crowd and a surface that turns as it dries."
+ },
+ {
+  "id": "mcg",
+  "name": "Melbourne Cricket Ground",
+  "gen": "Southern Park Oval",
+  "city": "Melbourne",
+  "cap": 100024,
+  "rope": 72,
+  "bnd": "BIG",
+  "pitch": "BOUNCY",
+  "tod": "DAY",
+  "wx": "CLOUDY",
+  "crowd": [
+   "#1c3f8a",
+   "#f2c230",
+   "#f4f7ff"
+  ],
+  "grass": [
+   78,
+   162,
+   74
+  ],
+  "stripe": "wide",
+  "hs": 1.2,
+  "sh": {
+   "e": 0.14,
+   "a0": 0,
+   "q": 0.03
+  },
+  "tiers": [
+   {
+    "r0": 4,
+    "h0": 1.8,
+    "r1": 24,
+    "h1": 10.5,
+    "rows": 10
+   },
+   {
+    "r0": 26,
+    "h0": 13,
+    "r1": 46,
+    "h1": 24,
+    "rows": 10
+   },
+   {
+    "r0": 48,
+    "h0": 26,
+    "r1": 68,
+    "h1": 38,
+    "rows": 10
+   }
+  ],
+  "seat": [
+   [
+    34,
+    70,
+    150
+   ],
+   [
+    230,
+    194,
+    48
+   ],
+   [
+    220,
+    224,
+    232
+   ]
+  ],
+  "sm": 0.45,
+  "roof": [
+   214,
+   218,
+   226
+  ],
+  "rf": "full",
+  "fas": [
+   "#1c3f8a",
+   "#f2c230"
+  ],
+  "spons": [
+   "#1c3f8a",
+   "#f2c230",
+   "#f4f7ff",
+   "#d9334e"
+  ],
+  "tx": [
+   "SOUTHERN",
+   "BOWL",
+   "APEX",
+   "T20 LIVE"
+  ],
+  "tow": {
+   "a": [
+    0.78,
+    2.36,
+    3.93,
+    5.5
+   ],
+   "h": 66,
+   "r": 84,
+   "pw": 6,
+   "ph": 6.4
+  },
+  "scr": {
+   "k": "wide",
+   "a": 2.4
+  },
+  "bk": "melbourne",
+  "sig": [
+   "bowlRim"
+  ],
+  "fl": 1,
+  "desc": "A giant oval bowl in a city park. Huge boundaries, true bounce and carry, and a hundred thousand voices under a grey sky."
+ },
+ {
+  "id": "lords",
+  "name": "Lord's",
+  "gen": "The Pavilion Ground",
+  "city": "London",
+  "cap": 31100,
+  "rope": 63,
+  "bnd": "MEDIUM",
+  "pitch": "GREEN",
+  "tod": "DAY",
+  "wx": "RAIN",
+  "crowd": [
+   "#f4f7ff",
+   "#7a1f3a",
+   "#e8c46a"
+  ],
+  "grass": [
+   70,
+   152,
+   76
+  ],
+  "stripe": "wide",
+  "hs": 0.76,
+  "sh": {
+   "e": 0.03,
+   "a0": 0.6
+  },
+  "tiers": [
+   {
+    "r0": 4,
+    "h0": 1.5,
+    "r1": 17,
+    "h1": 7.5,
+    "rows": 7
+   },
+   {
+    "r0": 18.5,
+    "h0": 9,
+    "r1": 29,
+    "h1": 15,
+    "rows": 7
+   },
+   {
+    "r0": 30,
+    "h0": 16.5,
+    "r1": 40,
+    "h1": 21,
+    "rows": 7
+   }
+  ],
+  "seat": [
+   [
+    230,
+    226,
+    214
+   ],
+   [
+    122,
+    40,
+    60
+   ],
+   [
+    90,
+    110,
+    96
+   ]
+  ],
+  "sm": 0.45,
+  "roof": [
+   236,
+   236,
+   232
+  ],
+  "rf": "arc",
+  "ra": [
+   0,
+   0.9
+  ],
+  "fas": [
+   "#7a1f3a",
+   "#f4f7ff"
+  ],
+  "spons": [
+   "#7a1f3a",
+   "#f4f7ff",
+   "#2f6a4a",
+   "#e8c46a"
+  ],
+  "tx": [
+   "CROWN",
+   "TEST DAY",
+   "MOUND",
+   "ELM"
+  ],
+  "tow": {
+   "a": [
+    0.7,
+    2.4,
+    3.9,
+    5.5
+   ],
+   "h": 42,
+   "r": 56,
+   "pw": 4,
+   "ph": 4.4
+  },
+  "scr": {
+   "k": "classic",
+   "a": 2.2
+  },
+  "bk": "london",
+  "sig": [
+   "pavilion"
+  ],
+  "fl": 0,
+  "slope": 1,
+  "desc": "Old brick, a white canopy and a famous sloping outfield. Green seam and a drizzly London sky give bowlers the early say."
+ },
+ {
+  "id": "newlands",
+  "name": "Newlands",
+  "gen": "Table View Ground",
+  "city": "Cape Town",
+  "cap": 25000,
+  "rope": 61,
+  "bnd": "MEDIUM",
+  "pitch": "GREEN",
+  "tod": "DAY",
+  "wx": "CLOUDY",
+  "crowd": [
+   "#1f8a4c",
+   "#f2c230",
+   "#f4f7ff"
+  ],
+  "grass": [
+   60,
+   154,
+   70
+  ],
+  "stripe": "diag",
+  "hs": 0.8,
+  "sh": {
+   "e": 0.05,
+   "a0": 0.9
+  },
+  "tiers": [
+   {
+    "r0": 4,
+    "h0": 1.5,
+    "r1": 17,
+    "h1": 7.5,
+    "rows": 7
+   },
+   {
+    "r0": 18.5,
+    "h0": 9,
+    "r1": 30,
+    "h1": 15.5,
+    "rows": 7
+   },
+   {
+    "r0": 31.5,
+    "h0": 17,
+    "r1": 41,
+    "h1": 21.5,
+    "rows": 7
+   }
+  ],
+  "seat": [
+   [
+    40,
+    112,
+    72
+   ],
+   [
+    222,
+    200,
+    60
+   ],
+   [
+    70,
+    140,
+    92
+   ]
+  ],
+  "sm": 0.55,
+  "roof": [
+   200,
+   206,
+   200
+  ],
+  "rf": "none",
+  "fas": [
+   "#1f8a4c",
+   "#f2c230"
+  ],
+  "spons": [
+   "#1f8a4c",
+   "#f2c230",
+   "#f4f7ff",
+   "#2f6df0"
+  ],
+  "tx": [
+   "TABLE",
+   "CAPE T20",
+   "OAK",
+   "SEA"
+  ],
+  "tow": {
+   "a": [
+    0.8,
+    2.36,
+    3.93,
+    5.5
+   ],
+   "h": 44,
+   "r": 58,
+   "pw": 4.2,
+   "ph": 4.6
+  },
+  "scr": {
+   "k": "classic",
+   "a": -2.3
+  },
+  "bk": "cape",
+  "sig": [
+   "oaks"
+  ],
+  "fl": 1,
+  "desc": "A leafy ground under a flat-topped mountain. Cloud rolls over the peak and the seam bowlers find movement and bounce."
+ },
+ {
+  "id": "dubai",
+  "name": "Dubai International Stadium",
+  "gen": "Desert Lights Arena",
+  "city": "Dubai",
+  "cap": 25000,
+  "rope": 62,
+  "bnd": "MEDIUM",
+  "pitch": "SLOW",
+  "tod": "NIGHT",
+  "wx": "HAZE",
+  "crowd": [
+   "#2fb36d",
+   "#f4f7ff",
+   "#c0352a"
+  ],
+  "grass": [
+   68,
+   154,
+   88
+  ],
+  "stripe": "check",
+  "hs": 0.95,
+  "sh": {
+   "e": 0.03,
+   "a0": 0
+  },
+  "tiers": [
+   {
+    "r0": 4,
+    "h0": 1.7,
+    "r1": 18,
+    "h1": 9,
+    "rows": 8
+   },
+   {
+    "r0": 19.5,
+    "h0": 11,
+    "r1": 32,
+    "h1": 18.5,
+    "rows": 8
+   },
+   {
+    "r0": 33.5,
+    "h0": 20.5,
+    "r1": 44,
+    "h1": 26,
+    "rows": 8
+   }
+  ],
+  "seat": [
+   [
+    44,
+    150,
+    100
+   ],
+   [
+    236,
+    240,
+    240
+   ],
+   [
+    190,
+    60,
+    50
+   ]
+  ],
+  "sm": 0.5,
+  "roof": [
+   222,
+   226,
+   232
+  ],
+  "rf": "full",
+  "fas": [
+   "#2fb36d",
+   "#f4f7ff"
+  ],
+  "spons": [
+   "#2fb36d",
+   "#f4f7ff",
+   "#c0352a",
+   "#e8c46a"
+  ],
+  "tx": [
+   "DESERT",
+   "OASIS",
+   "T20 LIVE",
+   "ZENITH"
+  ],
+  "tow": {
+   "a": [
+    0,
+    0.52,
+    1.05,
+    1.57,
+    2.1,
+    2.62,
+    3.14,
+    3.67,
+    4.19,
+    4.71,
+    5.24,
+    5.76
+   ],
+   "h": 36,
+   "r": 52,
+   "pw": 3.4,
+   "ph": 2.4
+  },
+  "scr": {
+   "k": "wide",
+   "a": 2.3
+  },
+  "bk": "dubai",
+  "sig": [
+   "roofLights"
+  ],
+  "fl": 1,
+  "desc": "A floodlit bowl at the edge of the desert. A dusty haze, a slow pitch that holds the ball and a skyline of glass towers."
+ },
+ {
+  "id": "gaddafi",
+  "name": "Gaddafi Stadium",
+  "gen": "Minaret Park",
+  "city": "Lahore",
+  "cap": 34000,
+  "rope": 63,
+  "bnd": "MEDIUM",
+  "pitch": "FLAT",
+  "tod": "NIGHT",
+  "wx": "DEW",
+  "crowd": [
+   "#0d7a45",
+   "#f4f7ff",
+   "#2fb36d"
+  ],
+  "grass": [
+   58,
+   152,
+   74
+  ],
+  "stripe": "band",
+  "hs": 1.04,
+  "sh": {
+   "e": 0.06,
+   "a0": 0.2
+  },
+  "tiers": [
+   {
+    "r0": 4,
+    "h0": 1.7,
+    "r1": 19,
+    "h1": 9.6,
+    "rows": 9
+   },
+   {
+    "r0": 20.5,
+    "h0": 12,
+    "r1": 34,
+    "h1": 20.5,
+    "rows": 9
+   },
+   {
+    "r0": 35.5,
+    "h0": 23,
+    "r1": 48,
+    "h1": 30,
+    "rows": 9
+   }
+  ],
+  "seat": [
+   [
+    18,
+    120,
+    70
+   ],
+   [
+    240,
+    244,
+    240
+   ],
+   [
+    60,
+    150,
+    100
+   ]
+  ],
+  "sm": 0.6,
+  "roof": [
+   232,
+   234,
+   238
+  ],
+  "rf": "arc",
+  "ra": [
+   1.5707963267948966,
+   1
+  ],
+  "fas": [
+   "#0d7a45",
+   "#f4f7ff"
+  ],
+  "spons": [
+   "#0d7a45",
+   "#f4f7ff",
+   "#e8c46a",
+   "#2f6df0"
+  ],
+  "tx": [
+   "MINAR",
+   "T20 LIVE",
+   "CITY",
+   "NOVA"
+  ],
+  "tow": {
+   "a": [
+    0.52,
+    1.57,
+    2.62,
+    3.67,
+    4.71,
+    5.76
+   ],
+   "h": 50,
+   "r": 66,
+   "pw": 5.2,
+   "ph": 5.6
+  },
+  "scr": {
+   "k": "tower",
+   "a": -2.2
+  },
+  "bk": "lahore",
+  "sig": [
+   "canopy"
+  ],
+  "fl": 1,
+  "desc": "A green-and-white bowl in an old city. True, flat pitches, heavy night dew and a crowd that never sits down."
+ },
+ {
+  "id": "ekana",
+  "name": "Ekana Stadium",
+  "gen": "Nawab Dome Arena",
+  "city": "Lucknow",
+  "cap": 50000,
+  "rope": 64,
+  "bnd": "MEDIUM",
+  "pitch": "DUSTY",
+  "tod": "NIGHT",
+  "wx": "CLEAR",
+  "crowd": [
+   "#39b9cf",
+   "#f08a24",
+   "#f4f7ff"
+  ],
+  "grass": [
+   66,
+   150,
+   76
+  ],
+  "stripe": "fan",
+  "ipl": "LSG",
+  "hs": 1,
+  "sh": {
+   "e": 0.04,
+   "a0": 0.8
+  },
+  "tiers": [
+   {
+    "r0": 4,
+    "h0": 1.7,
+    "r1": 19,
+    "h1": 9.6,
+    "rows": 9
+   },
+   {
+    "r0": 20.5,
+    "h0": 12,
+    "r1": 34,
+    "h1": 20.5,
+    "rows": 9
+   },
+   {
+    "r0": 35.5,
+    "h0": 23,
+    "r1": 48,
+    "h1": 30,
+    "rows": 9
+   }
+  ],
+  "seat": [
+   [
+    44,
+    160,
+    184
+   ],
+   [
+    240,
+    138,
+    36
+   ],
+   [
+    236,
+    240,
+    244
+   ]
+  ],
+  "sm": 0.5,
+  "roof": [
+   210,
+   224,
+   232
+  ],
+  "rf": "full",
+  "fas": [
+   "#39b9cf",
+   "#f08a24"
+  ],
+  "spons": [
+   "#39b9cf",
+   "#f08a24",
+   "#f4f7ff",
+   "#d9334e"
+  ],
+  "tx": [
+   "NAWAB",
+   "DOME",
+   "APEX",
+   "ORBIT"
+  ],
+  "tow": {
+   "a": [
+    0.52,
+    1.57,
+    2.62,
+    3.67,
+    4.71,
+    5.76
+   ],
+   "h": 50,
+   "r": 66,
+   "pw": 5.2,
+   "ph": 5.6
+  },
+  "scr": {
+   "k": "wide",
+   "a": -2.3
+  },
+  "bk": "lucknow",
+  "sig": [
+   "haloRing"
+  ],
+  "fl": 1,
+  "desc": "A modern night ground under a skyline of domes and arches. The surface is dry, slow to start and gripping for spinners."
+ },
+ {
+  "id": "mullanpur",
+  "name": "Mullanpur Stadium",
+  "gen": "Foothill Arena",
+  "city": "New Chandigarh",
+  "cap": 38000,
+  "rope": 66,
+  "bnd": "BIG",
+  "pitch": "BOUNCY",
+  "tod": "NIGHT",
+  "wx": "CLEAR",
+  "crowd": [
+   "#e54862",
+   "#e8c46a",
+   "#f4f7ff"
+  ],
+  "grass": [
+   70,
+   162,
+   72
+  ],
+  "stripe": "wide",
+  "ipl": "PBKS",
+  "hs": 0.9,
+  "sh": {
+   "e": 0.08,
+   "a0": 0
+  },
+  "tiers": [
+   {
+    "r0": 4,
+    "h0": 1.7,
+    "r1": 20,
+    "h1": 9,
+    "rows": 8
+   },
+   {
+    "r0": 21.5,
+    "h0": 11,
+    "r1": 35,
+    "h1": 18.5,
+    "rows": 8
+   },
+   {
+    "r0": 36.5,
+    "h0": 20.5,
+    "r1": 48,
+    "h1": 26,
+    "rows": 8
+   }
+  ],
+  "seat": [
+   [
+    220,
+    70,
+    96
+   ],
+   [
+    232,
+    196,
+    106
+   ],
+   [
+    236,
+    238,
+    244
+   ]
+  ],
+  "sm": 0.55,
+  "roof": [
+   236,
+   236,
+   240
+  ],
+  "rf": "arc",
+  "ra": [
+   1.5707963267948966,
+   1.2
+  ],
+  "fas": [
+   "#e54862",
+   "#e8c46a"
+  ],
+  "spons": [
+   "#e54862",
+   "#e8c46a",
+   "#f4f7ff",
+   "#2fb36d"
+  ],
+  "tx": [
+   "FOOTHILL",
+   "KINGS T20",
+   "VOLT",
+   "NOVA"
+  ],
+  "tow": {
+   "a": [
+    0.52,
+    1.57,
+    2.62,
+    3.67,
+    4.71,
+    5.76
+   ],
+   "h": 48,
+   "r": 70,
+   "pw": 5,
+   "ph": 5.4
+  },
+  "scr": {
+   "k": "wide",
+   "a": 2.3
+  },
+  "bk": "chandigarh",
+  "sig": [
+   "canopy"
+  ],
+  "fl": 1,
+  "desc": "A clean new ground in front of the foothills. Big boundaries, a hard pitch with good carry and a cool night breeze."
+ },
+ {
+  "id": "sms",
+  "name": "Sawai Mansingh Stadium",
+  "gen": "Pink Fort Park",
+  "city": "Jaipur",
+  "cap": 30000,
+  "rope": 58,
+  "bnd": "SHORT",
+  "pitch": "FLAT",
+  "tod": "DUSK",
+  "wx": "CLEAR",
+  "crowd": [
+   "#e65b9b",
+   "#2b6bd8",
+   "#f4f7ff"
+  ],
+  "grass": [
+   84,
+   150,
+   68
+  ],
+  "stripe": "diag",
+  "ipl": "RR",
+  "hs": 0.92,
+  "sh": {
+   "e": 0.05,
+   "a0": 1.1
+  },
+  "tiers": [
+   {
+    "r0": 3,
+    "h0": 1.5,
+    "r1": 16,
+    "h1": 8.6,
+    "rows": 8
+   },
+   {
+    "r0": 17,
+    "h0": 10.5,
+    "r1": 29,
+    "h1": 17.5,
+    "rows": 8
+   },
+   {
+    "r0": 30,
+    "h0": 19,
+    "r1": 41,
+    "h1": 24.5,
+    "rows": 8
+   }
+  ],
+  "seat": [
+   [
+    230,
+    110,
+    150
+   ],
+   [
+    240,
+    190,
+    170
+   ],
+   [
+    60,
+    100,
+    190
+   ]
+  ],
+  "sm": 0.58,
+  "roof": [
+   234,
+   150,
+   170
+  ],
+  "rf": "arc",
+  "ra": [
+   4.71238898038469,
+   1.1
+  ],
+  "fas": [
+   "#e65b9b",
+   "#2b6bd8"
+  ],
+  "spons": [
+   "#e65b9b",
+   "#2b6bd8",
+   "#f4f7ff",
+   "#e8c46a"
+  ],
+  "tx": [
+   "PINK",
+   "ROYAL",
+   "APEX",
+   "T20 LIVE"
+  ],
+  "tow": {
+   "a": [
+    0.8,
+    2.35,
+    3.9,
+    5.5
+   ],
+   "h": 46,
+   "r": 58,
+   "pw": 4.6,
+   "ph": 5
+  },
+  "scr": {
+   "k": "tower",
+   "a": -2.3
+  },
+  "bk": "jaipur",
+  "sig": [
+   "sandstone"
+  ],
+  "fl": 1,
+  "desc": "A pink-sandstone ground below a hill fort. Short square boundaries and a flat, quick surface make it a batter's evening."
+ }
+]

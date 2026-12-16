@@ -1,0 +1,191 @@
+{
+ "ROAD": {
+  "n": "Flat Road",
+  "ic": "▬",
+  "base": "FLAT",
+  "real": "FLAT",
+  "w0": 0,
+  "k": {
+   "swing": 0.75,
+   "seam": 0.6,
+   "turn": 0.3,
+   "crack": 0.08,
+   "bounce": 1.02,
+   "pace": 1,
+   "wr": 0.6
+  },
+  "wk": 0.86,
+  "carry": 0.14,
+  "par": 1.15,
+  "rep": {
+   "bo": 6,
+   "pa": 6,
+   "tu": 2,
+   "sw": 2
+  },
+  "helps": "BATTERS",
+  "blurb": "Hard, flat and true. Even bounce, almost no sideways movement, and the ball comes on to the bat. Big totals are normal."
+ },
+ "DRY": {
+  "n": "Dry / Spin",
+  "ic": "≋",
+  "base": "DUSTY",
+  "real": "DRY",
+  "w0": 0,
+  "k": {
+   "swing": 0.8,
+   "seam": 0.8,
+   "turn": 1.05,
+   "crack": 0.75,
+   "bounce": 0.95,
+   "pace": 1,
+   "wr": 1
+  },
+  "wk": 1,
+  "carry": -0.04,
+  "par": 0.94,
+  "rep": {
+   "bo": 4,
+   "pa": 4,
+   "tu": 7,
+   "sw": 3
+  },
+  "helps": "SPINNERS",
+  "blurb": "Dry and a little cracked. Spin grips from the first over and the bounce is a touch low. Batting gets harder as it ages."
+ },
+ "GREEN": {
+  "n": "Green / Seam",
+  "ic": "♣",
+  "base": "GREEN",
+  "real": "GREEN",
+  "w0": 0,
+  "k": {
+   "swing": 1.3,
+   "seam": 1.45,
+   "turn": 0.4,
+   "crack": 0.2,
+   "bounce": 1.08,
+   "pace": 1,
+   "wr": 0.7
+  },
+  "wk": 1.14,
+  "carry": -0.05,
+  "par": 0.9,
+  "rep": {
+   "bo": 7,
+   "pa": 7,
+   "tu": 2,
+   "sw": 8
+  },
+  "helps": "PACERS",
+  "blurb": "A grass covering keeps the seamers in the game. Swing and seam early, bounce that carries, runs later once the ball is old."
+ },
+ "BOUNCY": {
+  "n": "Bouncy",
+  "ic": "▲",
+  "base": "BOUNCY",
+  "real": "BOUNCY",
+  "w0": 0,
+  "k": {
+   "swing": 0.95,
+   "seam": 1.1,
+   "turn": 0.3,
+   "crack": 0.2,
+   "bounce": 1.2,
+   "pace": 1.04,
+   "wr": 0.8
+  },
+  "wk": 1.08,
+  "carry": 0.03,
+  "par": 1.02,
+  "rep": {
+   "bo": 9,
+   "pa": 8,
+   "tu": 2,
+   "sw": 4
+  },
+  "helps": "PACERS",
+  "blurb": "Pace and steep bounce. The ball climbs off a length, which rewards fast bowlers and punishes loose drives."
+ },
+ "SLOW": {
+  "n": "Slow / Low",
+  "ic": "◔",
+  "base": "SLOW",
+  "real": "SLOW",
+  "w0": 0,
+  "k": {
+   "swing": 0.8,
+   "seam": 0.75,
+   "turn": 0.85,
+   "crack": 0.3,
+   "bounce": 0.8,
+   "pace": 0.88,
+   "wr": 0.9
+  },
+  "wk": 0.96,
+  "carry": -0.12,
+  "par": 0.86,
+  "rep": {
+   "bo": 3,
+   "pa": 3,
+   "tu": 6,
+   "sw": 3
+  },
+  "helps": "SPINNERS · CUTTERS",
+  "blurb": "Low and slow. The ball skids on late and stops, timing is hard and boundaries are hard work."
+ },
+ "TURNER": {
+  "n": "Dusty Turner",
+  "ic": "☁",
+  "base": "DUSTY",
+  "real": "DUSTY",
+  "w0": 0.12,
+  "k": {
+   "swing": 0.6,
+   "seam": 0.55,
+   "turn": 1.65,
+   "crack": 1.05,
+   "bounce": 0.9,
+   "pace": 0.98,
+   "wr": 1.4
+  },
+  "wk": 1.05,
+  "carry": -0.07,
+  "par": 0.84,
+  "rep": {
+   "bo": 3,
+   "pa": 3,
+   "tu": 10,
+   "sw": 1
+  },
+  "helps": "SPINNERS",
+  "blurb": "Dry, dusty and breaking up. Big turn from ball one, low bounce, and it deteriorates fast. Spinners decide the match."
+ },
+ "WORN": {
+  "n": "Used / Worn",
+  "ic": "◍",
+  "base": "DUSTY",
+  "real": "DRY",
+  "w0": 0.4,
+  "k": {
+   "swing": 0.7,
+   "seam": 0.7,
+   "turn": 1.25,
+   "crack": 1.25,
+   "bounce": 0.88,
+   "pace": 0.97,
+   "wr": 1.2
+  },
+  "wk": 1.06,
+  "carry": -0.06,
+  "par": 0.88,
+  "rep": {
+   "bo": 3,
+   "pa": 4,
+   "tu": 8,
+   "sw": 2
+  },
+  "helps": "SPINNERS · SEAMERS",
+  "blurb": "A tired, much-used strip. Uneven bounce, rough patches and some shooters. Hard to bat on and gets worse."
+ }
+}

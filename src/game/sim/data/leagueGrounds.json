@@ -1,0 +1,591 @@
+[
+ {
+  "id": "harbour",
+  "name": "Harbour Park",
+  "gen": "Seaside Oval",
+  "city": "Port Bay",
+  "cap": 18000,
+  "rope": 56,
+  "bnd": "SHORT",
+  "pitch": "FLAT",
+  "tod": "DAY",
+  "wx": "CLEAR",
+  "crowd": [
+   "#19a7a1",
+   "#ffffff",
+   "#f2b134"
+  ],
+  "grass": [
+   70,
+   160,
+   84
+  ],
+  "stripe": "band",
+  "ipl": "RCB",
+  "hs": 0.9,
+  "sh": {
+   "e": 0.04,
+   "a0": 1.2
+  },
+  "tiers": [
+   {
+    "r0": 3,
+    "h0": 1.2,
+    "r1": 13,
+    "h1": 6.5,
+    "rows": 7
+   },
+   {
+    "r0": 14,
+    "h0": 8,
+    "r1": 25,
+    "h1": 14,
+    "rows": 8
+   }
+  ],
+  "seat": [
+   [
+    25,
+    150,
+    146
+   ],
+   [
+    240,
+    244,
+    248
+   ],
+   [
+    240,
+    170,
+    50
+   ]
+  ],
+  "sm": 0.6,
+  "roof": [
+   230,
+   235,
+   240
+  ],
+  "rf": "arc",
+  "fas": [
+   "#19a7a1",
+   "#ffffff"
+  ],
+  "spons": [
+   "#19a7a1",
+   "#ffffff",
+   "#f2b134",
+   "#244b7a"
+  ],
+  "tx": [
+   "HARBOUR",
+   "PORT T20",
+   "WAVE",
+   "BAYLINE"
+  ],
+  "tow": {
+   "a": [
+    0,
+    0.52,
+    1.05,
+    1.57,
+    2.1,
+    2.62,
+    3.14,
+    3.67,
+    4.19,
+    4.71,
+    5.24,
+    5.76
+   ],
+   "h": 34,
+   "r": 50,
+   "pw": 3.2,
+   "ph": 2.2
+  },
+  "scr": {
+   "k": "wide",
+   "a": 2.25
+  },
+  "bk": "mumbai",
+  "sig": [
+   "flags"
+  ],
+  "fl": 0,
+  "desc": "A friendly seaside ground with short boundaries and a flat deck. Bright, sunny and made for batting.",
+  "ra": [
+   1.57,
+   1.0
+  ]
+ },
+ {
+  "id": "silverline",
+  "name": "Silverline Oval",
+  "gen": "Silver Bowl",
+  "city": "Kingsford",
+  "cap": 26000,
+  "rope": 63,
+  "bnd": "MEDIUM",
+  "pitch": "GREEN",
+  "tod": "DUSK",
+  "wx": "CLOUDY",
+  "crowd": [
+   "#aab4c4",
+   "#1c2a4a",
+   "#ffffff"
+  ],
+  "grass": [
+   54,
+   140,
+   78
+  ],
+  "stripe": "ring",
+  "hs": 1,
+  "sh": {
+   "e": 0.03,
+   "a0": 0.6
+  },
+  "tiers": [
+   {
+    "r0": 4,
+    "h0": 1.5,
+    "r1": 17,
+    "h1": 7.5,
+    "rows": 7
+   },
+   {
+    "r0": 18.5,
+    "h0": 9,
+    "r1": 29,
+    "h1": 15,
+    "rows": 7
+   },
+   {
+    "r0": 30,
+    "h0": 16.5,
+    "r1": 40,
+    "h1": 21,
+    "rows": 7
+   }
+  ],
+  "seat": [
+   [
+    150,
+    160,
+    176
+   ],
+   [
+    34,
+    46,
+    80
+   ],
+   [
+    236,
+    238,
+    244
+   ]
+  ],
+  "sm": 0.55,
+  "roof": [
+   210,
+   216,
+   226
+  ],
+  "rf": "arc",
+  "ra": [
+   3.14,
+   1.2
+  ],
+  "fas": [
+   "#aab4c4",
+   "#1c2a4a"
+  ],
+  "spons": [
+   "#aab4c4",
+   "#1c2a4a",
+   "#e8c46a",
+   "#ffffff"
+  ],
+  "tx": [
+   "SILVER",
+   "CROWN",
+   "ARC",
+   "LINE"
+  ],
+  "tow": {
+   "a": [
+    0.7,
+    2.4,
+    3.9,
+    5.5
+   ],
+   "h": 42,
+   "r": 56,
+   "pw": 4,
+   "ph": 4.4
+  },
+  "scr": {
+   "k": "classic",
+   "a": 2.2
+  },
+  "bk": "delhi",
+  "sig": [
+   "pavilion"
+  ],
+  "fl": 1,
+  "slope": 1,
+  "desc": "A classic oval at dusk with a grassy, seaming surface. Pace bowlers love it."
+ },
+ {
+  "id": "goldcrescent",
+  "name": "Golden Crescent",
+  "gen": "Crescent Bowl",
+  "city": "Aurum",
+  "cap": 42000,
+  "rope": 66,
+  "bnd": "MEDIUM",
+  "pitch": "SLOW",
+  "tod": "NIGHT",
+  "wx": "HAZE",
+  "crowd": [
+   "#e9b620",
+   "#15151a",
+   "#ffffff"
+  ],
+  "grass": [
+   60,
+   148,
+   86
+  ],
+  "stripe": "fan",
+  "ipl": "KKR",
+  "hs": 1.15,
+  "sh": {
+   "e": 0.05,
+   "a0": 0.4
+  },
+  "tiers": [
+   {
+    "r0": 4,
+    "h0": 1.8,
+    "r1": 19,
+    "h1": 11.5,
+    "rows": 9
+   },
+   {
+    "r0": 20.5,
+    "h0": 14,
+    "r1": 33,
+    "h1": 25,
+    "rows": 9
+   },
+   {
+    "r0": 34.5,
+    "h0": 27.5,
+    "r1": 48,
+    "h1": 39,
+    "rows": 9
+   }
+  ],
+  "seat": [
+   [
+    233,
+    182,
+    32
+   ],
+   [
+    28,
+    28,
+    34
+   ],
+   [
+    240,
+    240,
+    240
+   ]
+  ],
+  "sm": 0.5,
+  "roof": [
+   40,
+   40,
+   48
+  ],
+  "rf": "full",
+  "ra": [
+   3.141592653589793,
+   0.9
+  ],
+  "fas": [
+   "#e9b620",
+   "#15151a"
+  ],
+  "spons": [
+   "#e9b620",
+   "#15151a",
+   "#ffffff",
+   "#c94a54"
+  ],
+  "tx": [
+   "GOLD",
+   "CRESCENT",
+   "AURUM",
+   "PRIME"
+  ],
+  "tow": {
+   "a": [
+    0.4,
+    1.85,
+    2.9,
+    3.4,
+    4.5,
+    5.9
+   ],
+   "h": 66,
+   "r": 68,
+   "pw": 5.4,
+   "ph": 6
+  },
+  "scr": {
+   "k": "classic",
+   "a": 2.3
+  },
+  "bk": "chennai",
+  "sig": [
+   "lasers"
+  ],
+  "fl": 1,
+  "desc": "A big night bowl under bright lights. The slow pitch rewards spin and patience."
+ },
+ {
+  "id": "legends",
+  "name": "Legends Arena",
+  "gen": "The Colosseum",
+  "city": "Capital City",
+  "cap": 80000,
+  "rope": 72,
+  "bnd": "BIG",
+  "pitch": "BOUNCY",
+  "tod": "NIGHT",
+  "wx": "CLEAR",
+  "crowd": [
+   "#ff8a1f",
+   "#15151a",
+   "#e5586a"
+  ],
+  "grass": [
+   48,
+   138,
+   76
+  ],
+  "stripe": "check",
+  "hs": 1.3,
+  "sh": {
+   "e": 0.14,
+   "a0": 0,
+   "q": 0.03
+  },
+  "tiers": [
+   {
+    "r0": 4,
+    "h0": 1.8,
+    "r1": 24,
+    "h1": 10.5,
+    "rows": 10
+   },
+   {
+    "r0": 26,
+    "h0": 13,
+    "r1": 46,
+    "h1": 24,
+    "rows": 10
+   },
+   {
+    "r0": 48,
+    "h0": 26,
+    "r1": 68,
+    "h1": 38,
+    "rows": 10
+   }
+  ],
+  "seat": [
+   [
+    255,
+    138,
+    31
+   ],
+   [
+    21,
+    21,
+    26
+   ],
+   [
+    229,
+    88,
+    106
+   ]
+  ],
+  "sm": 0.45,
+  "roof": [
+   30,
+   34,
+   44
+  ],
+  "rf": "full",
+  "fas": [
+   "#15151a",
+   "#ff8a1f"
+  ],
+  "spons": [
+   "#ff8a1f",
+   "#15151a",
+   "#ffffff",
+   "#35d0ff"
+  ],
+  "tx": [
+   "LEGEND",
+   "ARENA",
+   "ELITE",
+   "APEX"
+  ],
+  "tow": {
+   "a": [
+    0.78,
+    2.36,
+    3.93,
+    5.5
+   ],
+   "h": 66,
+   "r": 84,
+   "pw": 6,
+   "ph": 6.4
+  },
+  "scr": {
+   "k": "wide",
+   "a": 2.4
+  },
+  "bk": "mumbai",
+  "sig": [
+   "fireworks"
+  ],
+  "fl": 1,
+  "desc": "The ultimate stage: a huge three-tier arena, a bouncy pitch and a roaring night crowd."
+ },
+ {
+  "id": "dunes",
+  "name": "Sunrise Dunes",
+  "gen": "Desert Ground",
+  "city": "Dunemouth",
+  "cap": 30000,
+  "rope": 61,
+  "bnd": "MEDIUM",
+  "pitch": "DUSTY",
+  "tod": "DAY",
+  "wx": "HAZE",
+  "crowd": [
+   "#e0703c",
+   "#f4e3c2",
+   "#3a5a8c"
+  ],
+  "grass": [
+   96,
+   146,
+   72
+  ],
+  "stripe": "diag",
+  "ipl": "CSK",
+  "hs": 0.95,
+  "sh": {
+   "e": 0.03,
+   "a0": 0
+  },
+  "tiers": [
+   {
+    "r0": 4,
+    "h0": 1.7,
+    "r1": 19,
+    "h1": 9,
+    "rows": 8
+   },
+   {
+    "r0": 20.5,
+    "h0": 11,
+    "r1": 34,
+    "h1": 18,
+    "rows": 8
+   },
+   {
+    "r0": 35.5,
+    "h0": 20,
+    "r1": 47,
+    "h1": 25.5,
+    "rows": 8
+   }
+  ],
+  "seat": [
+   [
+    224,
+    112,
+    60
+   ],
+   [
+    244,
+    227,
+    194
+   ],
+   [
+    58,
+    90,
+    140
+   ]
+  ],
+  "sm": 0.6,
+  "roof": [
+   232,
+   214,
+   176
+  ],
+  "rf": "none",
+  "ra": [
+   1.5707963267948966,
+   1.35
+  ],
+  "fas": [
+   "#e0703c",
+   "#f4e3c2"
+  ],
+  "spons": [
+   "#e0703c",
+   "#f4e3c2",
+   "#3a5a8c",
+   "#e8c46a"
+  ],
+  "tx": [
+   "DUNES",
+   "SAND",
+   "OASIS",
+   "SUN"
+  ],
+  "tow": {
+   "a": [
+    0.7,
+    2.4,
+    3.9,
+    5.5
+   ],
+   "h": 44,
+   "r": 60,
+   "pw": 4.6,
+   "ph": 5
+  },
+  "scr": {
+   "k": "tower",
+   "a": -2.3
+  },
+  "bk": "rajasthan",
+  "sig": [
+   "flags"
+  ],
+  "fl": 0,
+  "desc": "A sun-baked ground at the edge of the desert. A dry, turning pitch and a loud orange crowd."
+ }
+]
